@@ -1,0 +1,21 @@
+[package]
+name = "vulkanphoto-viewer"
+version = "1.0.0"
+edition = "2021"
+authors = ["Shay Kadosh"]
+license = "MIT"
+description = "VulkanPhoto Viewer — Ultra-Fast Vulkan GPU Photo Viewer with 1600% Zoom, Zero-Lag Preload, GPU Grid Gallery & EXIF Inspector"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["wgpu", "wayland", "x11", "default_fonts"] }
+bytemuck = { version = "1.21", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp", "tiff", "gif", "ico", "qoi", "pnm", "tga"] }
+rfd = "0.15"
+arboard = "3.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
