@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=VulkanPhoto Viewer
+GenericName=GPU Photo Viewer
+Comment=Ultra-Fast Vulkan GPU Photo Viewer with 1600% Zoom, Zero-Lag Preload, Gallery Grid & EXIF Inspector
+Exec=vulkanphoto-viewer %F
+Icon=io.github.leumicard_code.VulkanPhotoViewer
+Terminal=false
+Categories=Graphics;Photography;Viewer;2DGraphics;
+Keywords=photo;image;viewer;vulkan;gpu;gallery;zoom;exif;raw;gif;
+MimeType=image/png;image/jpeg;image/webp;image/gif;image/bmp;image/tiff;image/x-icon;image/x-tga;image/x-portable-pixmap;image/x-canon-cr2;image/x-nikon-nef;image/x-sony-arw;image/x-adobe-dng;
+StartupNotify=true
+StartupWMClass=io.github.leumicard_code.VulkanPhotoViewer

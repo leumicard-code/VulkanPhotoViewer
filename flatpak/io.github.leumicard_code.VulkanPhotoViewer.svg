@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d121c"/>
+      <stop offset="100%" stop-color="#192334"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="24" fill="url(#bg)" stroke="#334155" stroke-width="3"/>
+  <!-- Photo frame -->
+  <rect x="18" y="22" width="76" height="62" rx="10" fill="url(#sky)"/>
+  <circle cx="72" cy="40" r="9" fill="#fde68a"/>
+  <path d="M18 72 L42 48 L60 66 L74 52 L94 74 L94 74 C94 80 90 84 84 84 L28 84 C22 84 18 80 18 74 Z" fill="#0f172a"/>
+  <!-- High-speed Vulkan zoom lens overlay -->
+  <circle cx="84" cy="82" r="24" fill="#0d121c" fill-opacity="0.92" stroke="url(#ring)" stroke-width="5.5"/>
+  <circle cx="84" cy="82" r="14" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="3 3"/>
+  <path d="M77 82 H91 M84 75 V89" stroke="#e2e8f0" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="101" y1="99" x2="113" y2="111" stroke="url(#ring)" stroke-width="7" stroke-linecap="round"/>
+</svg>
